@@ -41,6 +41,7 @@ $(function() { // Makes sure that your function is called once all the DOM eleme
       pet_info.happiness += 10;
        // Increase pet weight
       pet_info.weight += 5;
+      //pet_info.weight = pet_info.weight + "1" // the bug
       showMessage("was the brain yours? that's why I'm not full");
       dropImages(["pancakes.png", "apple.png", "brain.png"]);
       setPetState("wink");
